@@ -1,0 +1,848 @@
+[
+  {
+    "name": "codepulse",
+    "similarTo": ["code-pulse"],
+    "date": "2026-04-02",
+    "url": "https://github.com/andreduejon/codepulse/pull/4"
+  },
+  {
+    "name": "hofn",
+    "similarTo": ["hoek", "hono", "opn"],
+    "date": "2026-04-19",
+    "url": "https://github.com/saqibameen/can-i-publish/issues/1"
+  },
+  {
+    "name": "sqlrite",
+    "similarTo": ["sqlite", "sqlite3"],
+    "date": "2026-04-24",
+    "url": "https://github.com/joaoh82/rust_sqlite/pull/30"
+  },
+  {
+    "name": "agent-preflight",
+    "similarTo": ["agentpreflight"],
+    "date": "2026-04-26",
+    "url": "https://github.com/LanNguyenSi/agent-preflight/pull/21"
+  },
+  {
+    "name": "hnch",
+    "similarTo": ["knc9", "ncp", "once", "which"],
+    "date": "2026-04-28",
+    "url": "https://github.com/IIxauII/hnch/pull/13"
+  },
+  {
+    "name": "revealui",
+    "similarTo": ["reveal-ui"],
+    "date": "2026-05-02",
+    "url": "https://github.com/RevealUIStudio/revealui/pull/704"
+  },
+  {
+    "name": "agentnote",
+    "similarTo": ["agent-note"],
+    "date": "2026-05-02",
+    "url": "https://github.com/wasabeef/AgentNote/pull/52"
+  },
+  {
+    "name": "nxz",
+    "similarTo": ["n3", "nan", "ncp", "net", "nib", "np", "npm", "nps", "nsp", "nx"],
+    "date": "2026-05-03",
+    "url": "https://github.com/oorabona/node-liblzma/pull/135"
+  },
+  {
+    "name": "lna",
+    "similarTo": ["ava", "dva", "ini", "klona", "lab", "lerna", "lit", "long", "lunr", "np"],
+    "date": "2026-05-04",
+    "url": "https://github.com/qzind/lna/issues/1"
+  },
+  {
+    "name": "xl3",
+    "similarTo": ["bl", "cli", "n3", "ol", "rlp", "xhr", "xlsx", "xml", "xo", "xss"],
+    "date": "2026-05-08",
+    "url": "https://github.com/xl3-lang/xl3/pull/5"
+  },
+  {
+    "name": "pleasync",
+    "similarTo": ["deasync"],
+    "date": "2026-05-09",
+    "url": "https://github.com/sasakiyusuke2017015/pleasync/pull/11"
+  },
+  {
+    "name": "leanspec",
+    "similarTo": ["lean-spec"],
+    "date": "2026-05-20",
+    "url": "https://github.com/codervisor/leanspec/pull/311"
+  },
+  {
+    "name": "memoark",
+    "similarTo": ["remark"],
+    "date": "2026-06-10",
+    "url": "https://github.com/AndreLYL/memkin/pull/46"
+  },
+  {
+    "name": "dogent",
+    "similarTo": ["dedent", "dotenv", "moment"],
+    "date": "2026-06-11",
+    "url": "https://github.com/yegor256/dogent/issues/1"
+  },
+  {
+    "name": "fit-map",
+    "similarTo": ["is-map"],
+    "date": "2026-06-12",
+    "url": "https://github.com/forwardimpact/monorepo/issues/1724"
+  },
+  {
+    "name": "vers-js",
+    "similarTo": ["aes-js"],
+    "date": "2026-06-16",
+    "url": "https://github.com/windlasstech/vers-js/issues/17"
+  },
+  {
+    "name": "yawa",
+    "similarTo": ["ava", "yalc", "yaml", "yarn", "yazl"],
+    "date": "2026-06-17",
+    "url": "https://github.com/peterpeterparker/yawa/pull/2"
+  },
+  {
+    "name": "councilai",
+    "similarTo": ["council-ai"],
+    "date": "2026-06-21",
+    "url": "https://github.com/pedrofuentes/Council/pull/1305"
+  },
+  {
+    "name": "okftool",
+    "similarTo": ["okf-tool"],
+    "date": "2026-06-23",
+    "url": "https://github.com/ryansann/okftool/pull/7"
+  },
+  {
+    "name": "mnema",
+    "similarTo": ["mem"],
+    "date": "2026-07-02",
+    "url": "https://github.com/mnema-work/mnema/pull/104"
+  },
+  {
+    "name": "h2histogram",
+    "similarTo": ["h2-histogram"],
+    "date": "2026-07-03",
+    "url": "https://github.com/iopsystems/h2histogram-js/pull/7"
+  },
+  {
+    "name": "agentguard",
+    "similarTo": ["agent-guard"],
+    "date": "2026-07-04",
+    "url": "https://github.com/Sungho-pk42ac/agentguard/pull/286"
+  },
+  {
+    "name": "kiwa",
+    "similarTo": ["koa"],
+    "date": "2026-07-09",
+    "url": "https://github.com/cardene777/kiwa/pull/1375"
+  },
+  {
+    "name": "suve",
+    "similarTo": ["sade", "sane", "save", "scule", "serve", "use", "uvu", "vue"],
+    "date": "2026-07-14",
+    "url": "https://github.com/mpyw/suve/pull/854"
+  },
+  {
+    "name": "codeweb",
+    "similarTo": ["code-web"],
+    "date": "2026-07-19",
+    "url": "https://github.com/codeweb-hq/codeweb/pull/50"
+  },
+  {
+    "name": "biffo",
+    "similarTo": ["diff"],
+    "date": "2026-07-20",
+    "url": "https://github.com/keiranholloway/biffo-template/pull/303"
+  },
+  {
+    "name": "decant",
+    "similarTo": ["dedent", "recast"],
+    "date": "2026-07-25",
+    "url": "https://github.com/dosu-ai/decant/pull/57"
+  },
+  {
+    "name": "cfnsync",
+    "similarTo": ["gensync"],
+    "date": "2026-07-25",
+    "url": "https://github.com/tarahiman/cfnsync/pull/10"
+  },
+  {
+    "name": "tayk",
+    "similarTo": ["snyk", "tap", "tape", "tar", "taze", "walk"],
+    "date": "2026-07-27",
+    "url": "https://github.com/daiki-beppu/nyaucast/issues/98"
+  },
+  {
+    "name": "titen",
+    "similarTo": ["vite"],
+    "date": "2026-07-30",
+    "url": "https://github.com/RamaAditya49/titen/pull/6"
+  },
+  {
+    "name": "open-wiki",
+    "similarTo": ["openwiki"],
+    "date": "2026-08-01",
+    "url": "https://github.com/protonspy/open-wiki/pull/20"
+  },
+  {
+    "name": "cccollab",
+    "similarTo": ["cc-collab"],
+    "date": "2026-08-01",
+    "url": "https://github.com/kollaborativeai/cccollab/pull/50"
+  },
+  {
+    "name": "beni",
+    "similarTo": ["bigi", "bili", "bun", "ini", "send"],
+    "date": "2026-08-02",
+    "url": "https://github.com/ChiChuRita/benni/pull/4"
+  },
+  {
+    "name": "ai-lang",
+    "similarTo": ["ailang"],
+    "date": "2026-08-02",
+    "url": "https://github.com/dscanavall11/hadl/pull/10"
+  },
+  {
+    "name": "haic",
+    "similarTo": ["ai", "cac", "chai", "hapi", "has", "yalc"],
+    "date": "2026-08-03",
+    "url": "https://github.com/dscanavall11/hadl/pull/14"
+  },
+  {
+    "name": "depguard-ai",
+    "similarTo": ["depguard.ai"],
+    "date": "2026-08-03",
+    "url": "https://github.com/Guillaume-da/depguard-scan/pull/12"
+  },
+  {
+    "name": "trawl-cli",
+    "similarTo": ["trash-cli"],
+    "date": "2026-08-04",
+    "url": "https://github.com/rjwalters/trawl/pull/18"
+  },
+  {
+    "name": "scc-cli",
+    "similarTo": ["cp-cli"],
+    "date": "2026-08-04",
+    "url": "https://github.com/protonspy/spec-claude-code/pull/14"
+  },
+  {
+    "name": "oasts",
+    "similarTo": ["oas-ts"],
+    "date": "2026-08-05",
+    "url": "https://github.com/eve0415/oasts/pull/1"
+  },
+  {
+    "name": "conciv",
+    "similarTo": ["concat", "config"],
+    "date": "2026-08-06",
+    "url": "https://github.com/conciv-dev/conciv/pull/259"
+  },
+  {
+    "name": "app-atlas",
+    "similarTo": ["appatlas"],
+    "date": "2026-08-08",
+    "url": "https://github.com/nhorto/App-Atlas/pull/120"
+  },
+  {
+    "name": "orvix",
+    "similarTo": ["urix"],
+    "date": "2026-08-09",
+    "url": "https://github.com/lightningpixel/orvix/pull/13"
+  },
+  {
+    "name": "minsky",
+    "similarTo": ["minify"],
+    "date": "2026-08-10",
+    "url": "https://github.com/edobry/minsky/pull/2761"
+  },
+  {
+    "name": "leteo",
+    "similarTo": ["level", "leven", "metro"],
+    "date": "2026-08-12",
+    "url": "https://github.com/asanabrial/leteo/pull/25"
+  },
+  {
+    "name": "extenddb",
+    "similarTo": ["extend"],
+    "date": "2026-08-12",
+    "url": "https://github.com/ExtendDB/extenddb/pull/258"
+  },
+  {
+    "name": "wevna",
+    "similarTo": ["lerna", "levn"],
+    "date": "2026-08-13",
+    "url": "https://github.com/wevna/wevna/pull/49"
+  },
+  {
+    "name": "lfsx",
+    "similarTo": ["clsx", "fs", "less", "tsx", "xlsx"],
+    "date": "2026-08-14",
+    "url": "https://github.com/FerrLabs/LFSX/pull/67"
+  },
+  {
+    "name": "bug3-preflight-probe",
+    "similarTo": ["bug3.preflight-probe"],
+    "date": "2026-08-15",
+    "url": "https://github.com/sindresorhus/npm-name/pull/50"
+  },
+  {
+    "name": "onpar",
+    "similarTo": ["unhar"],
+    "date": "2026-08-16",
+    "url": "https://github.com/dshakes/onpar/pull/250"
+  },
+  {
+    "name": "adrkit",
+    "similarTo": ["pdfkit"],
+    "date": "2026-08-16",
+    "url": "https://github.com/mbeacom/adrkit/pull/156"
+  },
+  {
+    "name": "zashiki",
+    "similarTo": ["shiki"],
+    "date": "2026-08-17",
+    "url": "https://github.com/kounetsuman/zashiki/issues/15"
+  },
+  {
+    "name": "ostrom",
+    "similarTo": ["astro"],
+    "date": "2026-08-17",
+    "url": "https://github.com/onsager-ai/ostrom/pull/260"
+  },
+  {
+    "name": "strays",
+    "similarTo": ["stres"],
+    "date": "2026-08-17",
+    "url": "https://github.com/tisu19021997/strays/pull/3"
+  },
+  {
+    "name": "motes",
+    "similarTo": ["bytes"],
+    "date": "2026-08-19",
+    "url": "https://github.com/bcwatson22/motes/pull/3"
+  },
+  {
+    "name": "react-native-tour-guide",
+    "similarTo": ["react-native-tourguide"],
+    "date": "2026-08-19",
+    "url": "https://github.com/himanshu-lal4/react-native-tour-guide/pull/24"
+  },
+  {
+    "name": "ohmymcp",
+    "similarTo": ["oh-my-mcp"],
+    "date": "2026-08-19",
+    "url": "https://github.com/2026-Engineering-Contest/MCPeak/pull/192"
+  },
+  {
+    "name": "katajs",
+    "similarTo": ["kata-js"],
+    "date": "2026-08-20",
+    "url": "https://github.com/VicenzoMF/kata/pull/226"
+  },
+  {
+    "name": "piew",
+    "similarTo": ["iview", "pem", "pify", "ping", "pino", "viem"],
+    "date": "2026-08-22",
+    "url": "https://github.com/derhub/piew/pull/10"
+  },
+  {
+    "name": "titw",
+    "similarTo": ["jiti", "lit", "mitt", "tiag", "vite"],
+    "date": "2026-08-22",
+    "url": "https://github.com/drewdrewthis/titw/pull/19"
+  },
+  {
+    "name": "caura",
+    "similarTo": ["csurf"],
+    "date": "2026-08-22",
+    "url": "https://github.com/caura-ai/caura/issues/873"
+  },
+  {
+    "name": "selat",
+    "similarTo": ["delay", "flat", "slate", "split"],
+    "date": "2026-08-23",
+    "url": "https://github.com/fajarhide/selat/pull/53"
+  },
+  {
+    "name": "textui",
+    "similarTo": ["text-ui"],
+    "date": "2026-08-24",
+    "url": "https://github.com/softov/textui/pull/3"
+  },
+  {
+    "name": "krona",
+    "similarTo": ["cron", "irone", "klona", "koa", "konva"],
+    "date": "2026-08-29",
+    "url": "https://github.com/critow/krona/pull/35"
+  },
+  {
+    "name": "ctxr",
+    "similarTo": ["cbor", "cpr", "cpx", "tar"],
+    "date": "2026-08-30",
+    "url": "https://github.com/ayxuerui/contexture/pull/5"
+  },
+  {
+    "name": "lumem",
+    "similarTo": ["mem"],
+    "date": "2026-08-30",
+    "url": "https://github.com/vinihcrosa/lumem-os/pull/23"
+  },
+  {
+    "name": "sley",
+    "similarTo": ["mlly", "ses", "slug", "spdy"],
+    "date": "2026-09-01",
+    "url": "https://github.com/jiggy/sley/issues/3"
+  },
+  {
+    "name": "busker",
+    "similarTo": ["bser", "buffer", "user"],
+    "date": "2026-09-02",
+    "url": "https://github.com/logfoxai/busker/pull/2"
+  },
+  {
+    "name": "mfarm",
+    "similarTo": ["charm"],
+    "date": "2026-09-02",
+    "url": "https://github.com/Rkcr007/mfarm-cloud/pull/77"
+  },
+  {
+    "name": "okf-parser",
+    "similarTo": ["oxc-parser"],
+    "date": "2026-09-02",
+    "url": "https://github.com/franklinbaldo/okf-parser/pull/216"
+  },
+  {
+    "name": "loomai",
+    "similarTo": ["loom-ai"],
+    "date": "2026-09-04",
+    "url": "https://github.com/sleepunit-agents/loom/pull/90"
+  },
+  {
+    "name": "ai-qa",
+    "similarTo": ["aiqa"],
+    "date": "2026-09-04",
+    "url": "https://github.com/connorpham/ai-qa/pull/7"
+  },
+  {
+    "name": "earshot",
+    "similarTo": ["teashot"],
+    "date": "2026-09-06",
+    "url": "https://github.com/rishabhguptajs/earshot/pull/15"
+  },
+  {
+    "name": "rocas",
+    "similarTo": ["recast", "socks"],
+    "date": "2026-09-07",
+    "url": "https://github.com/Plumvery/rocas/pull/9"
+  },
+  {
+    "name": "unpii",
+    "similarTo": ["undici", "unpipe", "unzip"],
+    "date": "2026-09-08",
+    "url": "https://github.com/Rockbob89/unpii-sdk/pull/2"
+  },
+  {
+    "name": "tidyrepo",
+    "similarTo": ["tidy-repo"],
+    "date": "2026-09-08",
+    "url": "https://github.com/brbousnguar/vibetidy/pull/2"
+  },
+  {
+    "name": "ccprofile",
+    "similarTo": ["cc-profile"],
+    "date": "2026-09-08",
+    "url": "https://github.com/stebennett/claude-code-profiles/pull/28"
+  },
+  {
+    "name": "dsh-devloop",
+    "similarTo": ["dsh-dev-loop"],
+    "date": "2026-09-09",
+    "url": "https://github.com/jhfnetboy/DevLoop/pull/28"
+  },
+  {
+    "name": "treadling",
+    "similarTo": ["readline"],
+    "date": "2026-09-10",
+    "url": "https://github.com/Abhijeet34/treadling/pull/104"
+  },
+  {
+    "name": "limae",
+    "similarTo": ["livan", "mime"],
+    "date": "2026-09-11",
+    "url": "https://github.com/Luolc/limae/pull/168"
+  },
+  {
+    "name": "aho-corasick-ts",
+    "similarTo": ["ahocorasick-ts"],
+    "date": "2026-09-12",
+    "url": "https://github.com/NaoyaTatetsu/aho-corasick-ts/pull/22"
+  },
+  {
+    "name": "devsweep",
+    "similarTo": ["dev-sweep"],
+    "date": "2026-09-13",
+    "url": "https://github.com/Lukitaduarte/DevSweep/pull/10"
+  },
+  {
+    "name": "aiusage",
+    "similarTo": ["ai-usage"],
+    "date": "2026-09-13",
+    "url": "https://github.com/NotAFlightRisk/token-usage-dashboard/pull/7"
+  },
+  {
+    "name": "ranvi",
+    "similarTo": ["vanli"],
+    "date": "2026-09-13",
+    "url": "https://github.com/chaxus/ran/pull/409"
+  },
+  {
+    "name": "notio",
+    "similarTo": ["motion"],
+    "date": "2026-09-14",
+    "url": "https://github.com/JetFramez/naive/pull/9"
+  },
+  {
+    "name": "n8n-nodes-invisibleapi",
+    "similarTo": ["n8n-nodes-invisible-api"],
+    "date": "2026-09-14",
+    "url": "https://github.com/InvisibleApi/n8n-nodes-invisible-api/pull/2"
+  },
+  {
+    "name": "korail.js",
+    "similarTo": ["korailjs"],
+    "date": "2026-09-15",
+    "url": "https://github.com/devgyurak/korail.js/pull/3"
+  },
+  {
+    "name": "urlcode",
+    "similarTo": ["qrcode", "urlencode"],
+    "date": "2026-09-17",
+    "url": "https://github.com/jimhoyd-com/urlcode/pull/38"
+  },
+  {
+    "name": "pbip-lint",
+    "similarTo": ["pbiplint"],
+    "date": "2026-09-17",
+    "url": "https://github.com/pbiplint/pbiplint/pull/16"
+  },
+  {
+    "name": "repwrk",
+    "similarTo": ["remark"],
+    "date": "2026-09-20",
+    "url": "https://github.com/Fubar83/repwrk/pull/3"
+  },
+  {
+    "name": "turbokv",
+    "similarTo": ["turbo"],
+    "date": "2026-09-21",
+    "url": "https://github.com/krassx/turbokv/pull/9"
+  },
+  {
+    "name": "toolu",
+    "similarTo": ["toml"],
+    "date": "2026-09-22",
+    "url": "https://github.com/Falconiere/toolu/pull/235"
+  },
+  {
+    "name": "bencharts",
+    "similarTo": ["bizcharts", "echarts", "recharts"],
+    "date": "2026-09-23",
+    "url": "https://github.com/spdrman/BENCHarts/issues/6"
+  },
+  {
+    "name": "metrone",
+    "similarTo": ["metro"],
+    "date": "2026-09-24",
+    "url": "https://github.com/metrone-io/sdks/pull/2"
+  },
+  {
+    "name": "agent-007",
+    "similarTo": ["agent007"],
+    "date": "2026-09-25",
+    "url": "https://github.com/bill10/agent-007/pull/108"
+  },
+  {
+    "name": "virune",
+    "similarTo": ["irone"],
+    "date": "2026-09-26",
+    "url": "https://github.com/yaona807/virune/issues/706"
+  },
+  {
+    "name": "vereda",
+    "similarTo": ["remeda"],
+    "date": "2026-09-26",
+    "url": "https://github.com/riosgabriel/vereda/pull/115"
+  },
+  {
+    "name": "biliup",
+    "similarTo": ["bili"],
+    "date": "2026-09-27",
+    "url": "https://github.com/biliup/biliup/pull/1781"
+  },
+  {
+    "name": "tshc",
+    "similarTo": ["shx", "ssh2", "tsc", "tsd", "tsdx", "tshy", "tsm", "tsup", "tsx"],
+    "date": "2026-09-28",
+    "url": "https://github.com/typeshade/typeshade/pull/355"
+  },
+  {
+    "name": "justable",
+    "similarTo": ["stable"],
+    "date": "2026-09-28",
+    "url": "https://github.com/kihyun1998/justable/issues/7"
+  },
+  {
+    "name": "uno.ui",
+    "similarTo": ["uno-ui"],
+    "date": "2026-09-29",
+    "url": "https://github.com/uno-build/ui/pull/6"
+  },
+  {
+    "name": "agent-ready",
+    "similarTo": ["agentready"],
+    "date": "2026-09-30",
+    "url": "https://github.com/ahnafudin/agentready/pull/11"
+  },
+  {
+    "name": "cdkgithub",
+    "similarTo": ["cdk-github"],
+    "date": "2026-10-05",
+    "url": "https://github.com/FactbirdHQ/cdkgithub/issues/55"
+  },
+  {
+    "name": "control-kit",
+    "similarTo": ["controlkit"],
+    "date": "2026-10-05",
+    "url": "https://github.com/pbroom/control-kit/pull/95"
+  },
+  {
+    "name": "gh-upload",
+    "similarTo": ["rc-upload"],
+    "date": "2026-10-12",
+    "url": "https://github.com/link-foundation/gh-upload-log/pull/52"
+  },
+  {
+    "name": "gotauth",
+    "similarTo": ["oauth"],
+    "date": "2026-10-12",
+    "url": "https://github.com/gotauth/gotauth/issues/12"
+  },
+  {
+    "name": "net-guard",
+    "similarTo": ["netguard"],
+    "date": "2026-10-12",
+    "url": "https://github.com/holistis/tokenizen/pull/36"
+  },
+  {
+    "name": "vistalink",
+    "similarTo": ["vitalik"],
+    "date": "2026-10-13",
+    "url": "https://github.com/vistalink-technologies/vistalink-sdk/pull/2"
+  },
+  {
+    "name": "padcode",
+    "similarTo": ["pacote"],
+    "date": "2026-10-13",
+    "url": "https://github.com/thinxpro/padcode/pull/43"
+  },
+  {
+    "name": "flare-forge",
+    "similarTo": ["flareforge"],
+    "date": "2026-10-14",
+    "url": "https://github.com/everyai-com/flare-forge/pull/19"
+  },
+  {
+    "name": "foxcache",
+    "similarTo": ["nocache"],
+    "date": "2026-10-15",
+    "url": "https://github.com/itsryanarmani/foxcache/issues/107"
+  },
+  {
+    "name": "foxpack",
+    "similarTo": ["fixpack"],
+    "date": "2026-10-15",
+    "url": "https://github.com/itsryanarmani/foxpack/issues/90"
+  },
+  {
+    "name": "clawwright",
+    "similarTo": ["playwright"],
+    "date": "2026-10-15",
+    "url": "https://github.com/PHPCraftdream/clawwright/pull/15"
+  },
+  {
+    "name": "yugen",
+    "similarTo": ["hygen"],
+    "date": "2026-10-22",
+    "url": "https://github.com/trandat1114/Yugen-UI/pull/23"
+  },
+  {
+    "name": "hcs-cli",
+    "similarTo": ["cp-cli", "dts-cli"],
+    "date": "2026-10-23",
+    "url": "https://github.com/Oufrid/HCS/pull/4"
+  },
+  {
+    "name": "epito",
+    "similarTo": ["exit", "pino"],
+    "date": "2026-10-23",
+    "url": "https://github.com/alexandrapaiz/epitome/pull/246"
+  },
+  {
+    "name": "gitwhy",
+    "similarTo": ["git-why"],
+    "date": "2026-10-23",
+    "url": "https://github.com/dpologdvinity/gitwhy/pull/9"
+  },
+  {
+    "name": "opentrading",
+    "similarTo": ["opentracing"],
+    "date": "2026-10-23",
+    "url": "https://github.com/FinDaHuman/OpenTrading/pull/151"
+  },
+  {
+    "name": "comprs",
+    "similarTo": ["colors", "cors"],
+    "date": "2026-10-24",
+    "url": "https://github.com/derodero24/comprs/issues/752"
+  },
+  {
+    "name": "tobs",
+    "similarTo": ["atob", "cors", "hbs", "mobx", "os", "tebs", "toml", "vows", "xobos"],
+    "date": "2026-10-24",
+    "url": "https://github.com/BotHarness/DeepSeekBot/issues/2744"
+  },
+  {
+    "name": "specloop",
+    "similarTo": ["spec-loop"],
+    "date": "2026-10-25",
+    "url": "https://github.com/schussler/specloop/pull/5"
+  },
+  {
+    "name": "jetdom",
+    "similarTo": ["jest-dom", "jsdom"],
+    "date": "2026-10-26",
+    "url": "https://github.com/lucassarcanjo/oxidom/pull/47"
+  },
+  {
+    "name": "agent-lens",
+    "similarTo": ["agentlens"],
+    "date": "2026-10-26",
+    "url": "https://github.com/j0hn-42/agent-lens/pull/717"
+  },
+  {
+    "name": "flisk",
+    "similarTo": ["plist"],
+    "date": "2026-10-26",
+    "url": "https://github.com/flisk-sh/flisk/pull/2544"
+  },
+  {
+    "name": "declaw",
+    "similarTo": ["delay"],
+    "date": "2026-10-28",
+    "url": "https://github.com/sht02048/declaw/pull/22"
+  },
+  {
+    "name": "markdown-yo",
+    "similarTo": ["markdown_yo"],
+    "date": "2026-10-30",
+    "url": "https://github.com/shd101wyy/markdown-yo/pull/24"
+  },
+  {
+    "name": "clockworktz-data",
+    "similarTo": ["clockwork-tz-data"],
+    "date": "2026-11-01",
+    "url": "https://github.com/adamrichardturner/clockworktz/pull/8"
+  },
+  {
+    "name": "ccreceipt",
+    "similarTo": ["cc-receipt"],
+    "date": "2026-11-01",
+    "url": "https://github.com/thehorizoncompany/ccreceipt-cli/issues/24"
+  },
+  {
+    "name": "oxgl",
+    "similarTo": ["ol", "xml"],
+    "date": "2026-11-02",
+    "url": "https://github.com/oxgl-js/oxgl/pull/34"
+  },
+  {
+    "name": "evalid",
+    "similarTo": ["e-valid"],
+    "date": "2026-11-03",
+    "url": "https://github.com/surlymochan/evalid/pull/14"
+  },
+  {
+    "name": "usertax",
+    "similarTo": ["user.tax"],
+    "date": "2026-11-04",
+    "url": "https://github.com/omerozkilic/usertax/pull/24"
+  },
+  {
+    "name": "zoho-books-sdk",
+    "similarTo": ["zohobooks-sdk"],
+    "date": "2026-11-06",
+    "url": "https://github.com/ansh-devs/zoho-books-sdk/pull/10"
+  },
+  {
+    "name": "dshify",
+    "similarTo": ["tsify"],
+    "date": "2026-11-07",
+    "url": "https://github.com/Eatosin/dshify/pull/13"
+  },
+  {
+    "name": "aimanagement",
+    "similarTo": ["ai-management"],
+    "date": "2026-11-07",
+    "url": "https://github.com/minhkhoa99/AI_management/pull/14"
+  },
+  {
+    "name": "dsh-llm-proxy",
+    "similarTo": ["dsh-llmproxy"],
+    "date": "2026-11-08",
+    "url": "https://github.com/reyesyang/dsh-llm-http-proxy/pull/6"
+  },
+  {
+    "name": "pi-yt",
+    "similarTo": ["pify", "pinst"],
+    "date": "2026-11-09",
+    "url": "https://github.com/heohlee/pi-yt/issues/63"
+  },
+  {
+    "name": "vestry",
+    "similarTo": ["destroy", "retry"],
+    "date": "2026-11-10",
+    "url": "https://github.com/iBelieve/vestrycms/pull/2"
+  },
+  {
+    "name": "obmem",
+    "similarTo": ["mem"],
+    "date": "2026-11-10",
+    "url": "https://github.com/Chia1104/obmem/pull/14"
+  },
+  {
+    "name": "search-autocomplete",
+    "similarTo": ["search_auto_complete"],
+    "date": "2026-11-10",
+    "url": "https://github.com/OpenSourceAGI/qwksearch-research-agent/pull/522"
+  },
+  {
+    "name": "hsq",
+    "similarTo": ["h3", "has", "hbs", "he", "htm", "jsqr", "jss", "ms", "nsp", "os"],
+    "date": "2026-11-11",
+    "url": "https://github.com/hearsay-tools/squawk/issues/3246"
+  },
+  {
+    "name": "nativedom",
+    "similarTo": ["native-dom"],
+    "date": "2026-11-12",
+    "url": "https://github.com/lucassarcanjo/oxidom/pull/48"
+  },
+  {
+    "name": "finnomena",
+    "similarTo": ["minio", "pino"],
+    "date": "2026-11-13",
+    "url": "https://github.com/finnonemo/neon/pull/237"
+  }
+]

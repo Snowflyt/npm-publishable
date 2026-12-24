@@ -1,0 +1,35 @@
+name: Snapshot
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+
+  workflow_dispatch:
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - name: Checkout the repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+
+      - name: Build the snapshot
+        run: npm run snapshot
+
+      - name: Upload it to the “data” release
+        run: gh release upload data data/snapshot.json.gz --clobber
+
+      # GitHub turns off schedules after 60 days without commits
+      - name: Keep the schedule on
+        run: gh workflow enable snapshot.yml
