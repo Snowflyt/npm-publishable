@@ -1,9 +1,13 @@
 #!/usr/bin/env node
+import http from "node:http";
 import { parseArgs, styleText } from "node:util";
 
 import { checkName, checkPackage } from "./index.ts";
 
 try {
+  // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition -- Missing before Node.js 24.14
+  http.setGlobalProxyFromEnv?.();
+
   const { positionals: names, values } = parseArgs({
     allowPositionals: true,
     options: {

@@ -15,6 +15,7 @@ patios           likely
 npm compares names only when you publish, and `npm publish --dry-run` skips it.
 
 Requires Node.js 22 or later. Only npm’s public registry is supported.
+The command follows `HTTP_PROXY`, `HTTPS_PROXY` and `NO_PROXY` on Node.js 24.14 or later.
 
 ## Check a package
 
