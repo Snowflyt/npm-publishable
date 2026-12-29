@@ -1,7 +1,7 @@
+import { hash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { isBuiltin } from "node:module";
 import { join } from "node:path";
-import { gzipSync } from "node:zlib";
 
 /**
  * - `taken`: The name is in use.
@@ -28,18 +28,68 @@ interface Snapshot {
 }
 
 /**
- * Find which of these packages are on npm, leaving out unpublished ones.
- * npm returns at most 1,000 matches.
+ * Query npm’s package index, which is sorted by name and leaves out unpublished packages.
+ * It returns at most 1,000 names.
  */
-async function findPublished(names: readonly string[]): Promise<Set<string>> {
-  const response = await fetch("https://replicate.npmjs.com/_all_docs", {
-    method: "POST",
-    headers: { "content-type": "application/json", "content-encoding": "gzip" },
-    body: gzipSync(JSON.stringify({ keys: names })), // Long names have thousands of variants
-  });
+async function queryIndex(query: {
+  key?: string;
+  startkey?: string;
+  endkey?: string;
+  limit?: number;
+}): Promise<string[]> {
+  const params = new URLSearchParams(
+    Object.entries(query).map(([key, value]) => [key, JSON.stringify(value)]),
+  );
+  const response = await fetch(`https://replicate.npmjs.com/_all_docs?${params.toString()}`);
   if (!response.ok) throw new Error(`npm’s package index answered ${response.status}`);
-  const { rows } = (await response.json()) as { rows: { id: string }[] };
-  return new Set(rows.map(({ id }) => id));
+  return ((await response.json()) as { rows: { id: string }[] }).rows.map(({ id }) => id);
+}
+
+/**
+ * Find the published packages whose names have the same letters, whatever the punctuation.
+ *
+ * A name of n letters can be punctuated in more than 4ⁿ⁻¹ ways, too many to look up one by one.
+ * Read the names starting with a prefix instead, and only when they don’t fit on one page, extend
+ * the prefix by the next letter or a mark.
+ */
+async function findPublished(letters: string): Promise<Set<string>> {
+  const found = new Set<string>();
+  let prefixes = ["-", letters[0]!]; // Old names can start with a hyphen
+  while (prefixes.length) {
+    const pages = await Promise.all(
+      prefixes.map((prefix) =>
+        queryIndex({
+          startkey: prefix,
+          endkey: prefix + /* Sorts last */ "\uffff",
+          limit: 1000,
+        }),
+      ),
+    );
+    for (const name of pages.flat()) if (name.replace(/[-._]/g, "") === letters) found.add(name);
+
+    prefixes = prefixes.flatMap((prefix, i) => {
+      const page = pages[i]!;
+      if (page.length < 1000) return [];
+      const next = letters[prefix.replace(/[-._]/g, "").length] ?? "";
+      // Leave out the names this page already covered
+      return Array.from("-._" + next, (char) => prefix + char).filter(
+        (longer) => longer + /* Sorts last */ "\uffff" > page.at(-1)!,
+      );
+    });
+  }
+  return found;
+}
+
+/**
+ * Find the unpublished packages whose names have the same letters, whatever the punctuation.
+ * CI splits their names into 4,096 files by a hash of the letters.
+ */
+async function findUnpublished(letters: string): Promise<Set<string>> {
+  const file = `unpublished/${hash("sha1", letters).slice(0, 3)}.txt`;
+  const response = await fetch(`https://snowflyt.github.io/npm-publishable/${file}`);
+  if (!response.ok) throw new Error(`GitHub Pages answered ${response.status} for ${file}`);
+  const names = (await response.text()).split("\n");
+  return new Set(names.filter((name) => name.replace(/[-._]/g, "") === letters));
 }
 
 /**
@@ -143,12 +193,14 @@ export async function checkName(name: string): Promise<Check> {
   if (problem) return { name, verdict: "refused", reasons: [problem] };
 
   if (name.startsWith("@"))
-    return (await findPublished([name])).has(name) ?
+    return (await queryIndex({ key: name })).length ?
         { name, verdict: "taken", reasons: [] }
       : { name, verdict: "clear", reasons: ["npm doesn’t compare scoped names"] };
 
-  const [published, { likely, refusals, ...snapshot }] = await Promise.all([
-    findPublished([name]),
+  const letters = name.replace(/[-._]/g, "");
+  const [published, unpublished, { likely, refusals, ...snapshot }] = await Promise.all([
+    findPublished(letters),
+    findUnpublished(letters),
     fetchSnapshot(),
   ]);
   const dependents = new Map(Object.entries(snapshot.dependents));
@@ -163,39 +215,8 @@ export async function checkName(name: string): Promise<Check> {
       reasons: [`Refused on ${refusal.date} for ${refusal.similarTo.join(", ")}: ${refusal.url}`],
     };
 
-  // Up to three marks, like react-native-gesture-handler
-  const stripped = name.replace(/[-._]/g, "");
-  const variants = new Set([stripped]);
-  for (const mark of "-._")
-    for (let i = 1; i < stripped.length; ++i) {
-      const one = stripped.slice(0, i) + mark + stripped.slice(i);
-      variants.add(one);
-      for (let j = i + 2; j < one.length; ++j) {
-        const two = one.slice(0, j) + mark + one.slice(j);
-        variants.add(two);
-        for (let k = j + 2; k < two.length; ++k)
-          variants.add(two.slice(0, k) + mark + two.slice(k));
-      }
-    }
-  // Popular packages can have more marks or mix them, like socket.io-client
-  for (const other of dependents.keys())
-    if (other.replace(/[-._]/g, "") === stripped) variants.add(other);
-  variants.delete(name);
-  const sameLetters = await findPublished(Array.from(variants));
-
-  // Unpublished packages count too, but npm only shows them one at a time.
-  // Try the variants with at most one mark.
-  const queue = Array.from(variants).filter((variant) => variant.length <= stripped.length + 1);
-  while (queue.length)
-    await Promise.all(
-      queue.splice(0, 20).map(async (variant) => {
-        const { ok, status } = await fetch(`https://registry.npmjs.org/${variant}`, {
-          method: "HEAD",
-        });
-        if (ok) sameLetters.add(variant);
-        else if (status !== 404) throw new Error(`npm answered ${status} for ${variant}`);
-      }),
-    );
+  const sameLetters = published.union(unpublished);
+  sameLetters.delete(name);
 
   // Packages npm named for being close to a refused name.
   // It named them again whenever another close name came up, even the ones with few dependents.

@@ -49,13 +49,13 @@ The command exits with 1 if anything is `taken`, `refused` or `likely`, and 2 if
 ## How names are compared
 
 npm documents [the punctuation rule](https://blog.npmjs.org/post/168978377570/new-package-moniker-rules) but not the edit distance one.
-We worked it out from 141 refusals reported on GitHub since April 2026, which are listed in [`refusals.json`](data/refusals.json).
+We worked it out from 141 refusals reported on GitHub from April to November 2026, which are listed in [`refusals.json`](data/refusals.json).
 
 Unpublished packages count for the punctuation rule but not for edit distance.
 
 Dependents are counted by [ecosyste.ms](https://packages.ecosyste.ms), which includes `devDependencies`.
 
-The refusals and popular packages are updated daily in the [`data` release](https://github.com/Snowflyt/npm-publishable/releases/tag/data).
+The popular packages are updated daily in the [`data` release](https://github.com/Snowflyt/npm-publishable/releases/tag/data), and the names of unpublished packages every four hours on GitHub Pages.
 Every check downloads the latest copy, so an old version of this tool still gives current results.
 
 If your name is refused, use a scope, as in `@you/name`.

@@ -1,4 +1,5 @@
-import { gunzipSync, gzipSync } from "node:zlib";
+import { hash } from "node:crypto";
+import { gzipSync } from "node:zlib";
 
 import { expect, test, vi } from "vitest";
 
@@ -12,18 +13,35 @@ const snapshot = JSON.stringify({
   ],
 });
 
-const published = ["react", "socket.io-client", "foo-widget-kit"];
-const unpublished = ["bar-widget"];
+const published = ["react", "socket.io-client", "foo-widget-kit", "foo-bar.baz", "f__o.o--c_a-r."]
+  .concat(
+    // More than fit on one page, on both sides of the names to find
+    Array.from({ length: 2500 }, (_, i) => `foo-${i}`),
+    Array.from({ length: 2500 }, (_, i) => `foo-bar-${i}`),
+  )
+  .sort();
+const unpublished = ["bar-widget", "one-two-three-four-five"];
 
-vi.stubGlobal("fetch", (url: string, init?: RequestInit) => {
+vi.stubGlobal("fetch", (url: string) => {
   if (url.endsWith("/snapshot.json.gz")) return Promise.resolve(new Response(gzipSync(snapshot)));
-  if (init?.method === "HEAD") {
-    const name = url.slice("https://registry.npmjs.org/".length);
-    const status = published.includes(name) || unpublished.includes(name) ? 200 : 404;
-    return Promise.resolve(new Response(null, { status }));
+  if (url.includes("/unpublished/")) {
+    const names = unpublished.filter((name) =>
+      url.endsWith(`/${hash("sha1", name.replace(/[-._]/g, "")).slice(0, 3)}.txt`),
+    );
+    return Promise.resolve(new Response(names.join("\n")));
   }
-  const { keys } = JSON.parse(gunzipSync(init!.body as Buffer).toString()) as { keys: string[] };
-  const rows = keys.filter((key) => published.includes(key)).map((id) => ({ id }));
+  const {
+    key,
+    startkey = key,
+    endkey = key,
+    limit = Infinity,
+  } = Object.fromEntries(
+    Array.from(new URL(url).searchParams, ([name, value]) => [name, JSON.parse(value) as unknown]),
+  ) as { key?: string; startkey?: string; endkey?: string; limit?: number };
+  const rows = published
+    .filter((id) => id >= startkey! && id <= endkey!)
+    .slice(0, limit)
+    .map((id) => ({ id }));
   return Promise.resolve(Response.json({ rows }));
 });
 
@@ -33,8 +51,11 @@ test.for([
   ["Foo", "refused", [expect.stringMatching(/^Not a valid name/)]],
   ["plough", "refused", ["Refused on 2026-12-24 for plugh: https://example.com"]],
   ["foowidget-kit", "refused", ["Same as foo-widget-kit apart from punctuation"]],
+  ["foobarbaz", "refused", ["Same as foo-bar.baz apart from punctuation"]],
+  ["foocar", "refused", ["Same as f__o.o--c_a-r. apart from punctuation"]],
   ["socketio-client", "refused", ["Same as socket.io-client apart from punctuation"]],
   ["barwidget", "refused", ["Same as bar-widget apart from punctuation"]],
+  ["onetwothreefourfive", "refused", ["Same as one-two-three-four-five apart from punctuation"]],
   ["bar-widget", "clear", []],
   ["plughs", "refused", ["Edit distance 1 from plugh, which blocked plough"]],
   ["patios", "likely", ["Edit distance 2 from axios, which has 257245 dependents"]],

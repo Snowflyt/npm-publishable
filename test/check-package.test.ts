@@ -16,13 +16,14 @@ const packages: Record<string, object> = {
   "bar-widget": { time: { "1.0.0": "", unpublished: {} } }, // Every version unpublished
 };
 
-vi.stubGlobal("fetch", (url: string, init?: RequestInit) => {
+vi.stubGlobal("fetch", (url: string) => {
   if (url.endsWith("/snapshot.json.gz"))
     return Promise.resolve(
       new Response(gzipSync('{ "dependents": {}, "likely": 700, "refusals": [] }')),
     );
-  if (init?.method === "POST") return Promise.resolve(Response.json({ rows: [] }));
-  if (init?.method === "HEAD") return Promise.resolve(new Response(null, { status: 404 }));
+  if (url.includes("/unpublished/")) return Promise.resolve(new Response("bar-widget"));
+  if (url.startsWith("https://replicate.npmjs.com/"))
+    return Promise.resolve(Response.json({ rows: [] }));
   const found = packages[url.slice("https://registry.npmjs.org/".length)];
   return Promise.resolve(Response.json(found ?? {}, { status: found ? 200 : 404 }));
 });
