@@ -1,0 +1,50 @@
+name: Unpublished names
+
+on:
+  schedule:
+    - cron: "41 */4 * * *"
+
+  workflow_dispatch:
+    inputs:
+      list:
+        description: Start from the list at this URL instead of the one on GitHub Pages
+
+concurrency: unpublished
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+      contents: read
+      id-token: write
+      pages: write
+    environment: github-pages
+
+    steps:
+      - name: Checkout the repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: lts/*
+
+      - name: Add the latest unpublished names
+        run: npm run ci:fetch-unpublished
+        env:
+          LIST: ${{ inputs.list }}
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: pages
+
+      - name: Deploy to GitHub Pages
+        uses: actions/deploy-pages@v5
+
+      # GitHub turns off schedules after 60 days without commits
+      - name: Keep the schedule on
+        run: gh workflow enable unpublished.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
