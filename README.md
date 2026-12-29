@@ -50,7 +50,7 @@ The command exits with 1 if anything is `taken`, `refused` or `likely`, and 2 if
 ## How names are compared
 
 npm documents [the punctuation rule](https://blog.npmjs.org/post/168978377570/new-package-moniker-rules) but not the edit distance one.
-We worked it out from 141 refusals reported on GitHub from April to November 2026, which are listed in [`refusals.json`](data/refusals.json).
+We worked it out from 410 refusals reported on GitHub from April to December 2026, which are listed in [`refusals.json`](data/refusals.json).
 
 Unpublished packages count for the punctuation rule but not for edit distance.
 
