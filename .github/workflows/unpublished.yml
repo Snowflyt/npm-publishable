@@ -40,6 +40,10 @@ jobs:
         with:
           path: pages
 
+      # GitHub can take most of a minute to list a new upload: https://github.com/actions/deploy-pages/issues/451
+      - name: Wait for the upload to be listed
+        run: sleep 60
+
       - name: Deploy to GitHub Pages
         uses: actions/deploy-pages@v5
 
